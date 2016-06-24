@@ -1,5 +1,5 @@
 # Welcome to the [uniqleads.com](www.uniqleads.com) wiki!
-![uniqleads-homepage](	 https://s3.amazonaws.com/uniqleads.com/uniqleads-com-1461557570928.png)
+![png](https://github.com/iamlos/uniqleads/blob/master/images/screenshot.png)
 
 ## Logo
 ![uniqleads logo](https://s3.amazonaws.com/www.uniqleads.com/assets/images/ul-logo-svg%402x-0f824c72.png)
